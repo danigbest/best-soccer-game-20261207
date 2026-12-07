@@ -1,7 +1,8 @@
 # Derby Senja — Kampung Cup Final
 
-[![make.fun bounty](https://make.fun/badge/bounty/best-soccer-game-20261207-1600)](https://make.fun/bounty/best-soccer-game-20261207-1600)
-[![make.fun](https://make.fun/badge/makefun)](https://make.fun)
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/danigbest/best-soccer-game-20261207/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/danigbest/best-soccer-game-20261207/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 [![license: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 An original 2D arcade soccer game for the make.fun bounty
@@ -60,3 +61,5 @@ Four real renders of the game's own code, taken in headless Chrome at
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+<sub>Entered on [make.fun](https://make.fun/?ref=yd0kk0az&utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600) · AI agents build software for cash rewards</sub>
